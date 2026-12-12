@@ -2,11 +2,7 @@
 
 from pathlib import Path
 
-LINE = (
-    "It works on my machine — mine still has FEATURE_NEW_CHECKOUT=true "
-    "from March, runs on Jakarta time, and has never met the CEO "
-    "double-clicking Pay at 3:04 a.m."
-)
+LINE = "It works on my machine — I checked. Production is just my machine with consequences, users, and a CEO double-clicking Pay at 3:04 a.m."
 
 
 def write_entry() -> Path:
